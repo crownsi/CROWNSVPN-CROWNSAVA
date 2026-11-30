@@ -30,8 +30,6 @@ vless://4182eca8-1d3d-42d1-8221-4564e0ef752d@kek1bcj7f1vunr8tola1.sellerape.cc:4
 
 
 
-
-
 sput2
 vless://f34ad5d5-fcc0-4e80-b99a-dc9988ea4438@81.90.17.220:443?encryption=none&flow=xtls-rprx-vision&type=raw&security=reality&headerType=none&fp=firefox&sni=www.nvidia.com&pbk=BwYEsOceGvFRp4Cqbc2gHYGSeqbohltSc0oIhUJBw0g&sid=d823f610fcf74b22#%F0%9F%87%B5%F0%9F%87%B1%20IV%20%F0%9F%9B%B8%20[Vision]
 hysteria2://f34ad5d5-fcc0-4e80-b99a-dc9988ea4438@81.90.17.220:443?sni=hy.convertpdfer.com&security=tls#%F0%9F%87%B5%F0%9F%87%B1IV%20%F0%9F%9A%80%20[Auto-Speed]%20/%20proxy
@@ -73,8 +71,7 @@ vless://481ce585-79be-4d81-8ce3-36f8ed2e2ee3@212.192.220.202:443?encryption=none
 
 
 
-SUPR AUTO
-
+SUPRAUTO
 
 
 PVNDORA RYMINIA
