@@ -80,18 +80,6 @@ vless://481ce585-79be-4d81-8ce3-36f8ed2e2ee3@212.192.220.202:443?encryption=none
 
 
 
-
-
-
-
-
-KEYND
-
-
-
-
-
-
 SUPR AUTO
 
 
