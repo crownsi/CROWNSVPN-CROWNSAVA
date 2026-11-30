@@ -43,7 +43,6 @@ hy2://f34ad5d5-fcc0-4e80-b99a-dc9988ea4438@212.227.94.15:443/?sni=hy.convertpdfe
 
 
 Sput
-vless://d4793439-97da-4a34-9e49-dad20f6b1d24@fin.fastrocket.top:443?encryption=none&flow=xtls-rprx-vision&type=raw&security=reality&headerType=none&fp=firefox&sni=cdn.callibri.ru&pbk=OGqOspz2-nKeFWcEmmfjNdc1Qbo2-RZipj_Nhq85Z1Q&sid=9d3f#%F0%9F%87%AA%F0%9F%87%BA%20%D0%90%D0%B2%D1%82%D0%BE%D0%BF%D0%B8%D0%BB%D0%BE%D1%82-proxy-3
 vless://d4793439-97da-4a34-9e49-dad20f6b1d24@pl.fastrocket.top:443?encryption=none&flow=xtls-rprx-vision&type=raw&security=reality&headerType=none&fp=firefox&sni=cdn.callibri.ru&pbk=E1RaUcoghDBC28rMNk-vMVWUWUe5aUEdnYOc9MvJIn8&sid=dfa7#%F0%9F%87%AA%F0%9F%87%BA%20%D0%90%D0%B2%D1%82%D0%BE%D0%BF%D0%B8%D0%BB%D0%BE%D1%82-proxy-4
 vless://d4793439-97da-4a34-9e49-dad20f6b1d24@lv.fastrocket.top:443?encryption=none&flow=xtls-rprx-vision&type=raw&security=reality&headerType=none&fp=firefox&sni=fitauto.ru&pbk=N5zCax3QgaRsVrEqMEZ31OhQBzm7nekOtwa6iOk5SiI&sid=2572&spx=%2F#%F0%9F%87%AA%F0%9F%87%BA%20%D0%90%D0%B2%D1%82%D0%BE%D0%BF%D0%B8%D0%BB%D0%BE%D1%82-proxy-5
 vless://d4793439-97da-4a34-9e49-dad20f6b1d24@de.fastrocket.top:443?encryption=none&flow=xtls-rprx-vision&type=raw&security=reality&headerType=none&fp=firefox&sni=fitauto.ru&pbk=igUKqwnHWQQUgKeZmsWkBUQObdZ0YjAqQTGdsG2QOAo&sid=fd46#%F0%9F%87%AA%F0%9F%87%BA%20%D0%90%D0%B2%D1%82%D0%BE%D0%BF%D0%B8%D0%BB%D0%BE%D1%82-proxy-6
