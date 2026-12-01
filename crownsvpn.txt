@@ -1,14 +1,5 @@
 vless://49758716-0952-4685-92e1-12a7937b3d70@2.27.26.144:443?encryption=none&flow=xtls-rprx-vision&type=raw&security=reality&headerType=none&fp=firefox&sni=aq-1.global-cdn.org&pbk=HKkU-5UanGjWdmX8E-EGulXMk1BnidkFsVveyyOlTg8&sid=90f9d05bf95cb335&spx=%2F#%F0%9F%92%8C%F0%9F%86%98CROWNSAVA-TELEGRAM
 
-kaukaz
-vless://35756d01-e8c5-4dd7-88a7-ad8dbdbae27c@94.183.164.174:443?encryption=none&flow=xtls-rprx-vision&type=raw&security=reality&headerType=none&fp=firefox&sni=optim.tildacdn.pub&pbk=LKzEfpr5OzGLf2Mu07TW8BoHOZuy-iz5GVc0MHh8AEM&sid=84e4dac0e8d3a8ca#%F0%9F%87%B3%F0%9F%87%B1Netherlands%D0%9F%D1%80%D0%BE%D0%B1%D0%BD%D1%8B%D0%B9
-vless://35756d01-e8c5-4dd7-88a7-ad8dbdbae27c@94.183.164.63:443?encryption=none&flow=xtls-rprx-vision&type=raw&security=reality&headerType=none&fp=firefox&sni=optim.tildacdn.pub&pbk=54D9VU01h1iNtBP1XVSrQJr_7Cabjg8VC692kjT_VEg#%F0%9F%87%B3%F0%9F%87%B1%D0%98%D0%98%D0%BD%D0%B42
-vless://35756d01-e8c5-4dd7-88a7-ad8dbdbae27c@cdnyou.midasin.top:15454?encryption=none&type=xhttp&security=reality&path=%2Fapi%2Fv1%2Fstream%2Ftelemetry&host=cdnyou.midasin.top&mode=stream-up&extra=%7B%22xmux%22%3A%7B%22cMaxReuseTimes%22%3A0%2C%22maxConnections%22%3A%222-4%22%2C%22hKeepAlivePeriod%22%3A0%2C%22hMaxRequestTimes%22%3A%22600-900%22%2C%22hMaxReusableSecs%22%3A%22600-1200%22%7D%2C%22xPaddingBytes%22%3A%22100-1000%22%2C%22scMaxBufferedPosts%22%3A30%2C%22scStreamUpServerSecs%22%3A%2220-80%22%7D&fp=firefox&sni=cdnyou.midasin.top&pbk=twWi56DKtoILKggLneAAKiImijnegvCxgMtye8_YGgY&sid=18eaf5745edcb518#%F0%9F%87%A9%F0%9F%87%AA%D0%98%D0%98%D0%B3%D0%B5%D1%802
-vless://35756d01-e8c5-4dd7-88a7-ad8dbdbae27c@31.56.185.233:443?encryption=none&flow=xtls-rprx-vision&type=raw&security=reality&headerType=none&fp=firefox&sni=optim.tildacdn.pub&pbk=54D9VU01h1iNtBP1XVSrQJr_7Cabjg8VC692kjT_VEg#%F0%9F%87%B3%F0%9F%87%B1%D0%98%D0%98%D0%BD%D0%B41
-
-
-
-
 
 
 bltest
