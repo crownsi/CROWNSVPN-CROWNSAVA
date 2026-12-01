@@ -47,9 +47,7 @@ vless://f34ad5d5-fcc0-4e80-b99a-dc9988ea4438@2.152.86.69:9443?encryption=none&se
 vless://f34ad5d5-fcc0-4e80-b99a-dc9988ea4438@212.227.94.15:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=www.amazon.com&fp=firefox&pbk=BwYEsOceGvFRp4Cqbc2gHYGSeqbohltSc0oIhUJBw0g&sid=d823f610fcf74b22&type=tcp#%F0%9F%87%AA%F0%9F%87%B8%20I%20%F0%9F%9B%B8%20%5BVision%5D%20%2F%20proxy
 vless://f34ad5d5-fcc0-4e80-b99a-dc9988ea4438@2.152.86.69:9453?encryption=none&security=reality&sni=www.google.com&fp=firefox&pbk=BwYEsOceGvFRp4Cqbc2gHYGSeqbohltSc0oIhUJBw0g&sid=d823f610fcf74b22&type=grpc&serviceName=grpc#%F0%9F%87%A7%F0%9F%87%BE%20V%20%F0%9F%9B%B0%EF%B8%8F%20%5BgRPC%5D%20%2F%20proxy
 vless://f34ad5d5-fcc0-4e80-b99a-dc9988ea4438@2.152.86.69:8444?encryption=none&security=reality&sni=www.apple.com&fp=firefox&pbk=BwYEsOceGvFRp4Cqbc2gHYGSeqbohltSc0oIhUJBw0g&sid=d823f610fcf74b22&type=grpc&serviceName=grpc#%F0%9F%87%A9%F0%9F%87%AA%20II%20%F0%9F%9B%B0%EF%B8%8F%20%5BgRPC%5D%20%2F%20proxy
-vless://f34ad5d5-fcc0-4e80-b99a-dc9988ea4438@31.77.158.95:9452?encryption=none&security=reality&sni=www.samsung.com&fp=firefox&pbk=BwYEsOceGvFRp4Cqbc2gHYGSeqbohltSc0oIhUJBw0g&sid=d823f610fcf74b22&type=grpc&serviceName=grpc#%F0%9F%87%B5%F0%9F%87%B1%20III%20%F0%9F%9B%B0%EF%B8%8F%20%5BgRPC%5D%20%2F%20proxy
 hy2://f34ad5d5-fcc0-4e80-b99a-dc9988ea4438@2.152.86.69:9448/?sni=hy.convertpdfer.com&alpn=h3&fp=chrome#%F0%9F%87%B8%F0%9F%87%AA%20I%20%F0%9F%9A%80%20%5BH2%5D%20%2F%20proxy
-hy2://f34ad5d5-fcc0-4e80-b99a-dc9988ea4438@212.227.94.15:443/?sni=hy.convertpdfer.com&alpn=h3&fp=chrome#%F0%9F%87%AA%F0%9F%87%B8%20I%20%F0%9F%9A%80%20%5BH2%5D%20%2F%20proxy
 
 
 
