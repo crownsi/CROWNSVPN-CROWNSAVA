@@ -1,5 +1,4 @@
 vless://49758716-0952-4685-92e1-12a7937b3d70@2.27.26.144:443?encryption=none&flow=xtls-rprx-vision&type=raw&security=reality&headerType=none&fp=firefox&sni=aq-1.global-cdn.org&pbk=HKkU-5UanGjWdmX8E-EGulXMk1BnidkFsVveyyOlTg8&sid=90f9d05bf95cb335&spx=%2F#%F0%9F%91%A8%E2%80%8D%F0%9F%92%BB%F0%9F%86%98CROWNSAVA-%D0%A2%D0%95%D0%9B%D0%95%D0%93%D0%A0%D0%90%D0%9C
-vless://49758716-0952-4685-92e1-12a7937b3d70@72.56.241.26:443?encryption=none&type=xhttp&security=reality&path=%2F10c92f4fd9122b4b6a461fd8&mode=packet-up&fp=firefox&sni=twitch.tv&pbk=JihJDlTsNQ1M-K2C3h6kOdKpGbAsSLJq-ThvaoCSjEg&sid=684c0e89cd158b54#%F0%9F%87%B8%F0%9F%87%AA%20Bridge%D0%A2%D0%B5%D1%81%D1%82%D0%BE%D0%B2%D1%8B%D0%B9
 vless://49758716-0952-4685-92e1-12a7937b3d70@132.243.65.185:443?mode=auto&path=%2F&security=reality&encryption=none&pbk=UZKrOusu0M0i3gnqDanh2yXXkTibNEjj41Hsvah2XlI&fp=firefox&spx=%2F&type=xhttp&sni=player.vimeo.com#%F0%9F%87%AA%F0%9F%87%AA%D0%AD%D1%81%D1%82%D0%BE%D0%BD%D0%B8%D1%8FТестовый
 
 
