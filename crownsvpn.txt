@@ -1,7 +1,6 @@
 vless://49758716-0952-4685-92e1-12a7937b3d70@2.27.26.144:443?encryption=none&flow=xtls-rprx-vision&type=raw&security=reality&headerType=none&fp=firefox&sni=aq-1.global-cdn.org&pbk=HKkU-5UanGjWdmX8E-EGulXMk1BnidkFsVveyyOlTg8&sid=90f9d05bf95cb335&spx=%2F#%F0%9F%91%A8%E2%80%8D%F0%9F%92%BB%F0%9F%86%98CROWNSAVA-%D0%A2%D0%95%D0%9B%D0%95%D0%93%D0%A0%D0%90%D0%9C
 
 gayk
-vless://d2add7d7-bede-40e2-bf7f-01593d1b4aca@buy.routelane.site:443?encryption=none&flow=xtls-rprx-vision&type=raw&security=reality&headerType=none&fp=chrome&sni=buy.routelane.site&pbk=Pe2s_j_2RBbk20ZeEGnK1xeBG33S8ErHC0x2sJ90KTs&sid=e3360a466e4b5217#%F0%9F%87%AA%F0%9F%87%BA%20%E2%9A%A1%EF%B8%8FGproxy-2
 vless://d2add7d7-bede-40e2-bf7f-01593d1b4aca@5.35.95.39:443?encryption=none&flow=xtls-rprx-vision&type=raw&security=reality&headerType=none&fp=qq&sni=buy.nimbara.space&pbk=BcOqu-wziZpdu2AqnaC7xTeKqpSaf0wgaWIW-vgAASc&sid=9f2a50b01d0017f0#%F0%9F%87%AA%F0%9F%87%BA%20%E2%9A%A1%EF%B8%8FGproxy-3
 vless://d2add7d7-bede-40e2-bf7f-01593d1b4aca@131.123.42.162:443?encryption=none&type=xhttp&security=reality&path=%2F&fp=qq&sni=lk.routelane.site&pbk=BcOqu-wziZpdu2AqnaC7xTeKqpSaf0wgaWIW-vgAASc&sid=9f2a50b01d0017f0#%F0%9F%87%AA%F0%9F%87%BA%20%E2%9A%A1%EF%B8%8FGproxy-4
 vless://d2add7d7-bede-40e2-bf7f-01593d1b4aca@195.123.208.21:443?encryption=none&flow=xtls-rprx-vision&type=raw&security=reality&headerType=none&fp=qq&sni=routelane.site&pbk=HZzVXJiZtiF9_73a6k14jPVD5OIKeZcIoLwhm9eMsgA&sid=a19d215aa067323b#%F0%9F%87%AA%F0%9F%87%BA%20%E2%9A%A1%EF%B8%8FGproxy-5
