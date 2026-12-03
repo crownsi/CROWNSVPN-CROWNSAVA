@@ -9,14 +9,6 @@ vless://881579c5-6b88-4f98-88ca-471bdd570f5b@kazanova.gorec.lol:443?encryption=n
 
 
 
-
-bltest
-vless://147d69f4-3c48-4402-ae7a-2f193e8df586@193.84.71.164:8443?type=xhttp&security=reality&path=%2Fbliss-md-xhttp&mode=auto&fp=chrome&sni=documente.md&pbk=WldylM7mkuVNIF2uc_g7ttzJ1yumCZGpcuEbz-bojTw&sid=5ab6de9ac874f0b1#%F0%9F%87%B2%F0%9F%87%A9%D0%9A%D0%B8%D1%88%D0%B8%D0%BD%D0%B5%D0%B2%E2%80%8B%E2%80%8B2
-vless://147d69f4-3c48-4402-ae7a-2f193e8df586@193.84.71.164:9443?type=grpc&security=reality&mode=gun&serviceName=bliss-md-grpc&fp=chrome&sni=documente.md&pbk=WldylM7mkuVNIF2uc_g7ttzJ1yumCZGpcuEbz-bojTw&sid=5ab6de9ac874f0b1#%F0%9F%87%B2%F0%9F%87%A9%D0%9A%D0%B8%D1%88%D0%B8%D0%BD%D0%B5%D0%B2%E2%80%8B%E2%80%8B%E2%80%8B3
-
-
-
-
 white
 vless://4182eca8-1d3d-42d1-8221-4564e0ef752d@pidorasina.waxy.host:443?encryption=none&security=reality&sni=pidorasina.waxy.host&fp=firefox&pbk=GMy-PcEngeft9AsKUBEAg6Z85oHAwvFPbZsiiW6ONxg&type=xhttp&path=admin%2Fprod%2F1vs1%2F&host=pidorasina.waxy.host#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%F0%9F%94%A5%20%2F%20proxy
 vless://4182eca8-1d3d-42d1-8221-4564e0ef752d@piska.waxy.host:443?encryption=none&type=xhttp&security=tls&path=%2F&host=piska.waxy.host&extra=%7B%22path%22%3A%22%2F%22%2C%22xPaddingKey%22%3A%22_dc%22%2C%22xPaddingHeader%22%3A%22X-Cache%22%2C%22xPaddingMethod%22%3A%22tokenish%22%2C%22uplinkHTTPMethod%22%3A%22PUT%22%2C%22xPaddingObfsMode%22%3Atrue%2C%22xPaddingPlacement%22%3A%22queryInHeader%22%7D&fp=firefox&sni=piska.waxy.host&alpn=h2%2Chttp%2F1.1#%F0%9F%87%A6%F0%9F%87%B9%20Austria%20/%20proxy
