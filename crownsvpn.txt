@@ -3,7 +3,6 @@ vless://d2add7d7-bede-40e2-bf7f-01593d1b4aca@run.travelofood.site:443?encryption
 gayk
 vless://d2add7d7-bede-40e2-bf7f-01593d1b4aca@159.194.237.209:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=app.routelane.site&fp=qq&pbk=81yvvqYWrskHL0mptz3ubghMLvlR9s8I8Uppatwu7ws&sid=e3b7402a169158aa&type=tcp#%D0%A8%D0%B2%D0%B5%D1%86%D0%B8%D1%8F%20%F0%9F%87%B8%F0%9F%87%AA%20%2F%20proxy
 vless://d2add7d7-bede-40e2-bf7f-01593d1b4aca@131.123.42.162:443?encryption=none&type=xhttp&security=reality&path=%2F&fp=qq&sni=lk.routelane.site&pbk=BcOqu-wziZpdu2AqnaC7xTeKqpSaf0wgaWIW-vgAASc&sid=9f2a50b01d0017f0#%F0%9F%87%AA%F0%9F%87%BA%20%E2%9A%A1%EF%B8%8FGproxy-4
-vless://d2add7d7-bede-40e2-bf7f-01593d1b4aca@82.148.240.119:443?encryption=none&flow=xtls-rprx-vision&type=raw&security=reality&headerType=none&fp=qq&sni=lk.crmdevelops.site&pbk=J7IeHJB-RvSuXpyGFYsnoKzrM4iSeCH0CJ3UBNA7Uhg&sid=28d891bbfd50d96e#%F0%9F%87%AA%F0%9F%87%BA%20%E2%9A%A1%EF%B8%8FGproxy-9
 vless://d2add7d7-bede-40e2-bf7f-01593d1b4aca@gamefydota.world:443?encryption=none&flow=xtls-rprx-vision&type=raw&security=reality&headerType=none&fp=qq&sni=gamefydota.world&pbk=GzkoQKEBGMGtMRH_8YCF_tlllXc1Y2RtS3UVKTTniTE&sid=b70a55acde153f58#%D0%91%D0%A1_%D0%9E%D0%91%D0%A5%D0%9E%D0%94G1
 
 
