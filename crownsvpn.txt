@@ -33,18 +33,6 @@ hysteria2://481ce585-79be-4d81-8ce3-36f8ed2e2ee3@62.113.70.95:443?security=tls#%
 
 
 
-gayk
-vless://d2add7d7-bede-40e2-bf7f-01593d1b4aca@159.194.237.209:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=app.routelane.site&fp=qq&pbk=81yvvqYWrskHL0mptz3ubghMLvlR9s8I8Uppatwu7ws&sid=e3b7402a169158aa&type=tcp#%D0%A8%D0%B2%D0%B5%D1%86%D0%B8%D1%8F%20%F0%9F%87%B8%F0%9F%87%AA%20%2F%20proxy
-vless://d2add7d7-bede-40e2-bf7f-01593d1b4aca@131.123.42.162:443?encryption=none&type=xhttp&security=reality&path=%2F&fp=qq&sni=lk.routelane.site&pbk=BcOqu-wziZpdu2AqnaC7xTeKqpSaf0wgaWIW-vgAASc&sid=9f2a50b01d0017f0#%F0%9F%87%AA%F0%9F%87%BA%20%E2%9A%A1%EF%B8%8FGproxy-4
-vless://d2add7d7-bede-40e2-bf7f-01593d1b4aca@64.188.76.124:443?encryption=none&flow=xtls-rprx-vision&type=raw&security=reality&headerType=none&fp=qq&sni=fi.galkago.online&pbk=BcOqu-wziZpdu2AqnaC7xTeKqpSaf0wgaWIW-vgAASc&sid=9f2a50b01d0017f0#%F0%9F%87%BB%F0%9F%87%A6%D0%92%D0%90%D0%A2%D0%98%D0%9A%D0%90%D0%9D
-vless://d2add7d7-bede-40e2-bf7f-01593d1b4aca@5.35.95.39:443?encryption=none&flow=xtls-rprx-vision&type=raw&security=reality&headerType=none&fp=qq&sni=buy.nimbara.space&pbk=BcOqu-wziZpdu2AqnaC7xTeKqpSaf0wgaWIW-vgAASc&sid=9f2a50b01d0017f0#%F0%9F%87%BB%F0%9F%87%A6%D0%92%D0%90%D0%A2%D0%98%D0%9A%D0%90%D0%9D2
-vless://d2add7d7-bede-40e2-bf7f-01593d1b4aca@159.194.237.209:443?encryption=none&flow=xtls-rprx-vision&type=raw&security=reality&headerType=none&fp=chrome&sni=api.entersitesss.online&pbk=Pe2s_j_2RBbk20ZeEGnK1xeBG33S8ErHC0x2sJ90KTs&sid=e3360a466e4b5217#%F0%9F%87%BB%F0%9F%87%A6%D0%92%D0%90%D0%A2%D0%98%D0%9A%D0%90%D0%9D3
-
-
-
-
-
-
 faster
 
 
