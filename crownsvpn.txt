@@ -39,7 +39,6 @@ vless://d2add7d7-bede-40e2-bf7f-01593d1b4aca@131.123.42.162:443?encryption=none&
 vless://d2add7d7-bede-40e2-bf7f-01593d1b4aca@64.188.76.124:443?encryption=none&flow=xtls-rprx-vision&type=raw&security=reality&headerType=none&fp=qq&sni=fi.galkago.online&pbk=BcOqu-wziZpdu2AqnaC7xTeKqpSaf0wgaWIW-vgAASc&sid=9f2a50b01d0017f0#%F0%9F%87%BB%F0%9F%87%A6%D0%92%D0%90%D0%A2%D0%98%D0%9A%D0%90%D0%9D
 vless://d2add7d7-bede-40e2-bf7f-01593d1b4aca@5.35.95.39:443?encryption=none&flow=xtls-rprx-vision&type=raw&security=reality&headerType=none&fp=qq&sni=buy.nimbara.space&pbk=BcOqu-wziZpdu2AqnaC7xTeKqpSaf0wgaWIW-vgAASc&sid=9f2a50b01d0017f0#%F0%9F%87%BB%F0%9F%87%A6%D0%92%D0%90%D0%A2%D0%98%D0%9A%D0%90%D0%9D2
 vless://d2add7d7-bede-40e2-bf7f-01593d1b4aca@159.194.237.209:443?encryption=none&flow=xtls-rprx-vision&type=raw&security=reality&headerType=none&fp=chrome&sni=api.entersitesss.online&pbk=Pe2s_j_2RBbk20ZeEGnK1xeBG33S8ErHC0x2sJ90KTs&sid=e3360a466e4b5217#%F0%9F%87%BB%F0%9F%87%A6%D0%92%D0%90%D0%A2%D0%98%D0%9A%D0%90%D0%9D3
-vless://d2add7d7-bede-40e2-bf7f-01593d1b4aca@rosdevlanding.site:443?encryption=none&flow=xtls-rprx-vision&type=raw&security=reality&headerType=none&fp=chrome&sni=rosdevlanding.site&pbk=BcOqu-wziZpdu2AqnaC7xTeKqpSaf0wgaWIW-vgAASc&sid=9f2a50b01d0017f0#%D0%91%D0%B5%D0%BB%D1%8B%D0%B5%20%D1%81%D0%BF%D0%B8%D1%81%D0%BA%D0%B8%20#3%20LTE%20%F0%9F%87%B7%F0%9F%87%BA
 
 
 
