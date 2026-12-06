@@ -1,4 +1,4 @@
-vless://d2add7d7-bede-40e2-bf7f-01593d1b4aca@run.travelofood.site:443?encryption=none&security=reality&sni=run.travelofood.site&fp=qq&pbk=GS4FZUJ-hf7LOAI-wolWo0h9OeVir_E_oUjFdNUkqH0&sid=b734e35d5de1adca&type=xhttp&path=%2F#%F0%9F%91%A8%E2%80%8D%F0%9F%92%BB%F0%9F%86%98CROWNSAVA-%D0%A2%D0%95%D0%9B%D0%95%D0%93%D0%A0%D0%90%D0%9C
+vless://db778867-c8b2-4629-980c-0a3fc7c6ae2d@0.0.0.0:3443?flow=xtls-rprx-vision&type=raw&security=reality&headerType=none&fp=firefox&sni=gismeteo.ru&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc#%F0%9F%91%A8%E2%80%8D%F0%9F%92%BB%F0%9F%86%98CROWNSAVA-%D0%A2%D0%95%D0%9B%D0%95%D0%93%D0%A0%D0%90%D0%9C
 
 sem
 vless://0a478dc1-134c-44ec-97da-c1d5ca296448@195.78.48.149:443?encryption=none&flow=xtls-rprx-vision&type=raw&security=reality&headerType=none&fp=firefox&sni=app.semen.best&pbk=fGEGtJE5t6HWaWlboLehj9cgteX6wGIKd3gWxHd4308&sid=8735f9fc32515186#%F0%9F%87%AB%F0%9F%87%B7%20[%D0%91%D1%8B%D1%81%D1%82%D1%80%D1%8B%D0%B9]%20%D0%9C%D0%BE%D1%81%D1%82%20-%20%D0%9F%D0%B0%D1%80%D0%B8%D0%B6
