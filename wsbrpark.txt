@@ -3,7 +3,7 @@ vless://3261bd58-4553-4fc5-a676-3e52256dd093@146.185.243.58:443?security=reality
 xank
 vless://5e9e9353-46f5-4a6b-b17d-8afbb1267877@2xhggtut.edgecdn.pro:443?encryption=none&flow=xtls-rprx-vision&type=raw&security=reality&headerType=none&fp=firefox&sni=lts.xanka.best&pbk=dEFU_6GUGwQ-w0iPTjLx09-h_9iV2YXEL5KZb7RSYxs&sid=d9128e746fe61e20#%F0%9F%8C%90%20%D0%90%D0%BD%D1%82%D0%B8%D0%B3%D0%BB%D1%83%D1%88%D0%B8%D0%BB%D0%BA%D0%B0%203
 vless://6469cc67-e61d-49d8-bbed-9a775b2f217a@188.225.75.31:20040?encryption=none&flow=xtls-rprx-vision&type=raw&security=reality&headerType=none&fp=firefox&sni=pic.rutubelist.ru&pbk=Ge-8rkiPNy1qAzhoOEjK3pnfWudo0MDMMtcdBXsEaxA&sid=0808cc6d4c0747a4#%F0%9F%8C%90%20%D0%90%D0%BD%D1%82%D0%B8%D0%B3%D0%BB%D1%83%D1%88%D0%B8%D0%BB%D0%BA%D0%B0%204
-
+vless://535eec92-ae95-40ee-8432-9adec84234ef@194.59.40.87:8443?encryption=none&flow=xtls-rprx-vision&type=raw&security=reality&headerType=none&fp=firefox&sni=pays.zanet.baby&pbk=HM4lmaGrw2ARxZ_8ZLwvET7RzBAtFrtYlcap4QK-QFE&sid=7ed51bf6#%F0%9F%8C%90%20%D0%90%D0%BD%D1%82%D0%B8%D0%B3%D0%BB%D1%83%D1%88%D0%B8%D0%BB%D0%BA%D0%B0%201
 
 
 clad
