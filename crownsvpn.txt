@@ -99,8 +99,8 @@ SUPRAUTO
 
 
 PVNDORA RYMINIA
-vless://4194bc80-8eb0-4da5-9ea7-9a9351322704@144.31.109.233:443?encryption=none&flow=xtls-rprx-vision&type=raw&security=reality&headerType=none&fp=firefox&sni=www.quietmargin.fyi&pbk=HzjnGiasoVGu7jDVuTvLQMVbLxi8ZVuHXgwUlV3YwiQ&sid=437f797da706fb2a#%F0%9F%87%AB%F0%9F%87%AE%D0%A4%D0%B8%D0%BD%D0%BB%D1%8F%D0%BD%D0%B4%D0%B8%D1%8F-%D0%AF%D1%89%D0%B8%D0%BA
-vless://4194bc80-8eb0-4da5-9ea7-9a9351322704@95.133.167.45:443?encryption=none&flow=xtls-rprx-vision&type=raw&security=reality&headerType=none&fp=firefox&sni=www.samsung.com&pbk=m_DgLbg3lGZae5ereAMUPt4bLz2BZpDa7_D1nd0JdCU&sid=fcbd525aed51d483#%F0%9F%87%B7%F0%9F%87%B4%D0%A0%D1%83%D0%BC%D1%8B%D0%BD%D0%B8%D1%8F-%D0%AF%D1%89%D0%B8%D0%BA
+vless://4194bc80-8eb0-4da5-9ea7-9a9351322704@144.31.109.233:443?encryption=none&flow=xtls-rprx-vision&type=raw&security=reality&headerType=none&fp=firefox&sni=www.quietmargin.fyi&pbk=HzjnGiasoVGu7jDVuTvLQMVbLxi8ZVuHXgwUlV3YwiQ&sid=437f797da706fb2a#%F0%9F%87%AB%F0%9F%87%AE%20%D0%A4%D0%B8%D0%BD%D0%BB%D1%8F%D0%BD%D0%B4%D0%B8%D1%8F-%D0%AF%D1%89%D0%B8%D0%BA
+vless://4194bc80-8eb0-4da5-9ea7-9a9351322704@95.133.167.45:443?encryption=none&flow=xtls-rprx-vision&type=raw&security=reality&headerType=none&fp=firefox&sni=www.copperquill.fyi&pbk=6d1y4f0ILAiKY1G4iNMirFeKid9QNNyfxWxfyKHV3Cw&sid=8ed7f2003e8f1319#%F0%9F%87%B7%F0%9F%87%B4%20%D0%A0%D1%83%D0%BC%D1%8B%D0%BD%D0%B8%D1%8F-%D0%AF%D1%89%D0%B8%D0%BA
 
 
 
