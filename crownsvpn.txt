@@ -40,14 +40,6 @@ vless://2049fb1f-463d-4e99-978f-6c97d54cf1e6@217.60.35.76:443?encryption=none&fl
 vless://2049fb1f-463d-4e99-978f-6c97d54cf1e6@187.52.45.14:443?encryption=none&flow=xtls-rprx-vision&type=raw&security=reality&headerType=none&fp=firefox&sni=portal04.coylll.ru&pbk=nrGR7hGENSmDn-2W2b9vw3BiGQjbQrhWbdYxnjwJYTg&sid=84831a1207b1bab0#%F0%9F%87%AB%F0%9F%87%AE%F0%9F%8C%8E%20%D0%A22%20/%20smart-normal-6
 
 
-pand
-vless://12e3b98f-192e-48e4-abd8-9586d8633673@31.76.113.17:6443?encryption=none&flow=xtls-rprx-vision&type=raw&security=reality&fm=%7B%22tcp%22%3A%5B%7B%22type%22%3A%22fragment%22%2C%22settings%22%3A%7B%22length%22%3A%2210-20%22%2C%22packets%22%3A%22tlshello%22%2C%22interval%22%3A%2210-20%22%7D%7D%5D%7D&headerType=none&fp=firefox&sni=ladoganafood.com&pbk=4mkfgxaZ7Ds4XykahHPKNBZ8MAawnp2V9YD4Okkwvio&sid=d8c2835df83cf7e4#%F0%9F%87%AE%F0%9F%87%B9%20%E2%9A%A1%EF%B8%8F%20Italy%20
-vless://12e3b98f-192e-48e4-abd8-9586d8633673@lake.graphmitics.xyz:443?encryption=none&flow=xtls-rprx-vision&type=raw&security=reality&headerType=none&fp=firefox&sni=lake.graphmitics.xyz&pbk=P8lrkB1Ak6bZBprPWeQxHtLQ9oyQBVv4afNHrdZgbD8&sid=bb7a77d4dfe6e1a8#%F0%9F%87%A7%F0%9F%87%BE%20Belarus
-vless://12e3b98f-192e-48e4-abd8-9586d8633673@main.graphmitics.xyz:443?encryption=none&flow=xtls-rprx-vision&type=raw&security=reality&headerType=none&fp=firefox&sni=main.graphmitics.xyz&pbk=PHLl2SK2JhtRMEinfac0q2KkERgnN7VnU7oAva4AxDk&sid=bdc5f4164752b577#%F0%9F%87%B9%F0%9F%87%B7%20Turkey
-vless://12e3b98f-192e-48e4-abd8-9586d8633673@my.mikewasof.stream:443?encryption=none&flow=xtls-rprx-vision&type=raw&security=reality&headerType=none&fp=firefox&sni=my.mikewasof.stream&pbk=Htk6xLUxCGm3NcMviyet2mmsg8hsILV-OtDPguvIWSw&sid=928dc4d929d2a561#%F0%9F%87%BA%F0%9F%87%B8%20USA
-
-
-
 xnk
 vless://531e3780-0f34-4e7c-91f8-7f9821a76508@91.225.106.148:8443?encryption=none&flow=xtls-rprx-vision&type=raw&security=reality&headerType=none&fp=firefox&sni=lt4.xanka.best&pbk=cHyidpYfI7HKnsHiVhMIbDAJApa09kDv0wSn2UhhT20&sid=d42a76bd#%F0%9F%87%B1%F0%9F%87%B9%20%D0%9B%D0%B8%D1%82%D0%B2%D0%B0%204
 vless://1118b899-209a-4677-990a-0013ee48e216@103.213.249.252:9248?encryption=none&flow=xtls-rprx-vision&type=raw&security=reality&headerType=none&fp=firefox&sni=litovka.xanka.best&pbk=YtzGSdN1C7cGR1__zBMDdEKq29ppjtqJoIUN48LpYAA&sid=292a3074#%F0%9F%87%B1%F0%9F%87%B9%20%D0%9B%D0%B8%D1%82%D0%B2%D0%B0%202
