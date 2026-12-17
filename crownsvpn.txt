@@ -8,11 +8,6 @@ vless://2049fb1f-463d-4e99-978f-6c97d54cf1e6@217.60.35.76:443?encryption=none&fl
 vless://2049fb1f-463d-4e99-978f-6c97d54cf1e6@187.52.45.14:443?encryption=none&flow=xtls-rprx-vision&type=raw&security=reality&headerType=none&fp=firefox&sni=portal04.coylll.ru&pbk=nrGR7hGENSmDn-2W2b9vw3BiGQjbQrhWbdYxnjwJYTg&sid=84831a1207b1bab0#%F0%9F%87%AA%F0%9F%87%BA%F0%9F%8C%8E%20SMART%20/%20proxy-normal-10
 
 
-de
-vless://49758716-0952-4685-92e1-12a7937b3d70@187.54.4.41:443?encryption=none&flow=xtls-rprx-vision&type=raw&security=reality&headerType=none&fp=firefox&sni=bg-adapt.static-s3.org&pbk=LhcTGnqGTs7rJgD52NUKBWH3-mPJBdkMJKLmz-M4jnk&sid=486a1a9c7288b70e#%F0%9F%87%A7%F0%9F%87%AC%20Bulgaria%20-%20SofiaTest
-
-
-
 
 prog
 vless://2ce22ea0-137e-47be-8c12-dcb90a9adfd8@orion.freerise.ru:443?encryption=none&type=xhttp&security=tls&path=%2Forion-c3f60d1c34a5&host=orion.freerise.ru&extra=%7B%22mode%22%3A%22packet-up%22%7D&fp=firefox&sni=orion.freerise.ru&alpn=h2#Moscow%20-%20Germany%20%F0%9F%87%A9%F0%9F%87%AA%20/%20proxy
