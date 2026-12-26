@@ -57,15 +57,6 @@ vless://e3e92df2-8191-5dcd-893c-766ddf2691d2@31.42.124.209:443?encryption=none&f
 
 
 
-prog
-vless://2ce22ea0-137e-47be-8c12-dcb90a9adfd8@orion.freerise.ru:443?encryption=none&type=xhttp&security=tls&path=%2Forion-c3f60d1c34a5&fp=chrome&sni=orion.freerise.ru&alpn=h2#Moscow%20-%20Germany%20%F0%9F%87%A9%F0%9F%87%AA%20/%20auto-vds
-vless://2ce22ea0-137e-47be-8c12-dcb90a9adfd8@orion.freerise.ru:443?encryption=none&type=xhttp&security=tls&path=%2Forion-c3f60d1c34a5&host=orion.freerise.ru&extra=%7B%22mode%22%3A%22packet-up%22%7D&fp=firefox&sni=orion.freerise.ru&alpn=h2#Moscow%20-%20Germany%20%F0%9F%87%A9%F0%9F%87%AA%20/%20auto-fvds
-vless://2ce22ea0-137e-47be-8c12-dcb90a9adfd8@orion.freerise.ru:443?encryption=none&type=xhttp&security=tls&path=%2Forion-c3f60d1c34a5&host=orion.freerise.ru&extra=%7B%22mode%22%3A%22packet-up%22%7D&fp=firefox&sni=orion.freerise.ru&alpn=h2#Moscow%20-%20Germany%20%F0%9F%87%A9%F0%9F%87%AA%20/%20proxy
-vless://2ce22ea0-137e-47be-8c12-dcb90a9adfd8@5ni4y5.d42.nordtile.ru:443?encryption=none&type=xhttp&security=tls&path=%2Fapi%2Fv1%2Fsync-d84c9e79%2F&host=5ni4y5.d42.nordtile.ru&mode=packet-up&extra=%7B%22mode%22%3A%22packet-up%22%2C%22noSSEHeader%22%3Atrue%2C%22uplinkChunkSize%22%3A%224096%22%2C%22uplinkHTTPMethod%22%3A%22GET%22%2C%22scMaxEachPostBytes%22%3A%2216384%22%2C%22uplinkDataPlacement%22%3A%22header%22%2C%22scMinPostsIntervalMs%22%3A%2215%22%7D&fp=firefox&sni=5ni4y5.d42.nordtile.ru&alpn=h2%2Chttp%2F1.1#%F0%9F%87%AA%F0%9F%87%BA%20%E2%9A%A1%EF%B8%8F%20LTE-v5
-vless://2ce22ea0-137e-47be-8c12-dcb90a9adfd8@svala.freerise.ru:443?encryption=none&type=xhttp&security=reality&path=%2Fxhttp65dbe45714ea6760bc0c&host=svala.freerise.ru&mode=packet-up&extra=%7B%22mode%22%3A%22packet-up%22%7D&fp=firefox&sni=svala.freerise.ru&pbk=QsOqjLRUgWg-Sa5bK1AlyvSnZMglI1CbivAcjwx2EQM&sid=3e0a60b2f53ec363&spx=%2F#%F0%9F%87%AA%F0%9F%87%BA%20%E2%9A%A1%EF%B8%8FMskSweden
-vless://2ce22ea0-137e-47be-8c12-dcb90a9adfd8@luna.freerise.ru:443?encryption=none&type=xhttp&security=tls&path=%2Fluna-483bf1f12a07&extra=%7B%22mode%22%3A%22auto%22%7D&fp=chrome&sni=luna.freerise.ru&alpn=h2#%F0%9F%87%AA%F0%9F%87%BA%20%E2%9A%A1%EF%B8%8F%20Msk-sweden-2
-
-
 pch
 vless://61340c7c-7fc1-4f29-b139-d6fa4586a5b6@168.113.135.92:443?encryption=none&flow=xtls-rprx-vision&type=raw&security=reality&headerType=none&fp=firefox&sni=boost.kadrovka.online&pbk=62-x5utSWTIeePQJVXk6yF1jT8JSsm3KCBTol_mlJBc&sid=cc762811&spx=%2F#%F0%9F%87%B8%F0%9F%87%B4%20%D0%90%D0%B2%D1%82%D0%BE%D0%B2%D1%8B%D0%B1%D0%BE%D1%80%20%C2%B7%20%F0%9D%97%9F%F0%9D%97%A7%F0%9D%97%98%20/%20nl-vk2
 vless://61340c7c-7fc1-4f29-b139-d6fa4586a5b6@168.113.137.56:443?encryption=none&flow=xtls-rprx-vision&type=raw&security=reality&headerType=none&fp=firefox&sni=Boost.kadrovka.online&pbk=62-x5utSWTIeePQJVXk6yF1jT8JSsm3KCBTol_mlJBc&sid=cc762811&spx=%2F#%F0%9F%87%B8%F0%9F%87%B4%20%D0%90%D0%B2%D1%82%D0%BE%D0%B2%D1%8B%D0%B1%D0%BE%D1%80%20%C2%B7%20%F0%9D%97%9F%F0%9D%97%A7%F0%9D%97%98%20/%20nl-vk3
